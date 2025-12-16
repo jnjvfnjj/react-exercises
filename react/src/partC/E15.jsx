@@ -1,0 +1,9 @@
+import React from 'react';
+
+export default function WarningBox() {
+    return (
+        <div style={{ backgroundColor: 'yellow', padding: '10px' }}>
+            Warning!
+        </div>
+    );
+}
